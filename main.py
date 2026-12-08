@@ -14,7 +14,7 @@ os.makedirs(DATA_DIR, exist_ok=True)
 DEMO_USER = "coaladmin"
 DEMO_PASS = "coal2026"
 
-KAGGLE_NGROK_URL = "https://quill-winnings-hamster.ngrok-free.dev/run-rag"
+KAGGLE_NGROK_URL = "abcde"
 
 # 2. THEN DEFINE YOUR ROUTES
 @app.get("/", response_class=HTMLResponse)
